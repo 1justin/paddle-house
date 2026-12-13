@@ -1,0 +1,6 @@
+# Slashless page URLs: permanent redirect to the canonical trailing-slash URL.
+# (Cloudflare otherwise answers these with a temporary 307.)
+/experience /experience/ 301
+/accommodations /accommodations/ 301
+/our-story /our-story/ 301
+/book /book/ 301
